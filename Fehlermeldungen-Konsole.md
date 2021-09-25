@@ -1,6 +1,7 @@
 <table>
 <tr><td>WarningCode</td><td>Beschreibung</td></tr>
 <tr><td>#000000</td><td>Login nicht möglich, Account ist bereits eingeloggt (account/PhoenixAccount.cs -> LogIn)</td></tr>
+<tr><td>#000001</td><td>Login nicht möglich, Account ist gebannt (account/PhoenixAccount.cs -> LogIn)</td></tr>
 </table>
 
 ***
