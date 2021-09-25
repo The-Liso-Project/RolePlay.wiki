@@ -8,7 +8,7 @@
 <tr><td>#000005</td><td>Der Account ist deaktiviert. (account/PhoenixAccount.cs -> LogIn)</td></tr>
 <tr><td>#000006</td><td>Der Account ist nicht auf der Whitelist. (account/PhoenixAccount.cs -> LogIn)</td></tr>
 <tr><td>#000007</td><td>Der Admin Rang des Accounts reicht nicht um den Wartungsmodus zu umgehen. (account/PhoenixAccount.cs -> LogIn)</td></tr>
-<tr><td>#000007</td><td>Der angegebene Accountname wird bereits verwerndet (account/AccountHandler.cs -> AccountRegister)</td></tr>
+<tr><td>#000008</td><td>Der angegebene Accountname wird bereits verwerndet (account/AccountHandler.cs -> AccountRegister)</td></tr>
 </table>
 
 ***
