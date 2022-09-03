@@ -9,6 +9,7 @@
 <tr><td>#000006</td><td>Der Account ist nicht auf der Whitelist. (account/PhoenixAccount.cs -> LogIn)</td></tr>
 <tr><td>#000007</td><td>Der Admin Rang des Accounts reicht nicht um den Wartungsmodus zu umgehen. (account/PhoenixAccount.cs -> LogIn)</td></tr>
 <tr><td>#000008</td><td>Der angegebene Accountname wird bereits verwerndet (account/AccountHandler.cs -> AccountRegister)</td></tr>
-<tr><td>#000009</td><td>Fehler beim Speichern der Spieler (handler/TimerHandler.cs -> save)</td></tr>
-<tr><td>#00000A</td><td>Fehler beim Speichern der Fahrzeuge (handler/TimerHandler.cs -> save)</td></tr>
+<tr><td>#000009</td><td>Fehler beim Speichern der Spieler (server/PhoenixModule_Timer.cs -> SavePlayerMainLoop)</td></tr>
+<tr><td>#00000A</td><td>Fehler beim Speichern der Fahrzeuge (server/PhoenixModule_Timer.cs -> SaveVehicleMainLoop)</td></tr>
+<tr><td>#00000B</td><td>Fehler beim Zahlen des Fraktionslohn (server/PhoenixModule_Timer.cs -> FactionPaymentMainLoop)</td></tr>
 </table>
